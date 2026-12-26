@@ -1,0 +1,146 @@
+{
+ "bomb": {
+  "subtitle": "subtitles.swvehicles.bomb",
+  "sounds": [
+   "swvehicles:bomb"
+  ]
+ },
+ "close": {
+  "subtitle": "subtitles.swvehicles.close",
+  "sounds": [
+   "swvehicles:close"
+  ]
+ },
+ "engine_arc170": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_arc170"
+  ]
+ },
+ "engine_atrt": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_atrt"
+  ]
+ },
+ "engine_barc": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_barc"
+  ]
+ },
+ "engine_eta2": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_eta2"
+  ]
+ },
+ "engine_gunship": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_gunship"
+  ]
+ },
+ "engine_juggernaut": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_juggernaut"
+  ]
+ },
+ "engine_laat": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_laat"
+  ]
+ },
+ "engine_tx130": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_tx130"
+  ]
+ },
+ "engine_ywing": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_ywing"
+  ]
+ },
+ "fire_arc170": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_arc170"
+  ]
+ },
+ "fire_atrt": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_atrt"
+  ]
+ },
+ "fire_barc": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_barc"
+  ]
+ },
+ "fire_eta2": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_eta2"
+  ]
+ },
+ "fire_gunship": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_gunship"
+  ]
+ },
+ "fire_juggernaut": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_juggernaut"
+  ]
+ },
+ "fire_laat": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_laat"
+  ]
+ },
+ "fire_tx130": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_tx130"
+  ]
+ },
+ "fire_ywing": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_ywing"
+  ]
+ },
+ "open": {
+  "subtitle": "subtitles.swvehicles.open",
+  "sounds": [
+   "swvehicles:open"
+  ]
+ },
+ "overheat": {
+  "subtitle": "subtitles.swvehicles.overheat",
+  "sounds": [
+   "swvehicles:overheat"
+  ]
+ },
+ "torpedo": {
+  "subtitle": "subtitles.swvehicles.torpedo",
+  "sounds": [
+   "swvehicles:torpedo"
+  ]
+ },
+ "fire_dc15s": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_dc15s"
+  ]
+ }
+}
